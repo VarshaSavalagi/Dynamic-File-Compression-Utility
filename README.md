@@ -489,48 +489,6 @@ outputs/benchmark_results.csv
 ```text
 images/benchmark_comparison.png
 ```
-
----
-
-# Screenshots
-
-Add screenshots inside:
-
-```text
-images/
-```
-
-Recommended screenshots:
-
-### Project Structure
-
-```text
-images/project_structure.png
-```
-
----
-
-### Compression Output
-
-```text
-images/compression_terminal_output.png
-```
-
----
-
-### Compression Ratio Chart
-
-```text
-images/compression_ratio.png
-```
-
----
-
-### Benchmark Comparison Chart
-
-```text
-images/benchmark_comparison.png
-```
 ---
 
 # Learning Outcomes
