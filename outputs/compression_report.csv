@@ -1,0 +1,7 @@
+timestamp,source_file,codec,original_size,compressed_size,compression_ratio
+2026-06-07 10:56:49,input_files/sample_log.txt,zstd,222,110,0.4955
+2026-06-07 11:26:10,input_files/sample_log.txt,zstd,222,110,0.4955
+2026-06-07 11:45:59,input_files/sample_log.txt,zstd,222,110,0.4955
+2026-06-07 14:13:16,input_files/sample_log.txt,zstd,222,110,0.4955
+2026-06-07 14:13:19,input_files/sample_log.txt,zstd,222,110,0.4955
+2026-06-07 14:13:19,input_files/sample_log.txt,lzma,222,168,0.7568

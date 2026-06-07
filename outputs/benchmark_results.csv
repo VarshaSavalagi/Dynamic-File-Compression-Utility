@@ -1,0 +1,4 @@
+codec,compression_ratio,time_seconds
+zstd,0.4955,1.957
+zstd,0.4955,0.454
+lzma,0.7568,0.34

@@ -1,0 +1,9 @@
+INFO User login successful
+INFO User login successful
+INFO User login successful
+
+WARNING Disk usage exceeded 80%
+WARNING Disk usage exceeded 80%
+
+ERROR Database connection timeout
+ERROR Database connection timeout

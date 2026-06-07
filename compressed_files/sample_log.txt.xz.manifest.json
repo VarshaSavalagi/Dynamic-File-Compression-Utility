@@ -1,0 +1,10 @@
+{
+    "source": "input_files/sample_log.txt",
+    "compressed": "compressed_files/sample_log.txt.xz",
+    "codec": "lzma",
+    "compression_level": 9,
+    "original_size": 222,
+    "compressed_size": 168,
+    "ratio": 0.7568,
+    "sha256": "047d16c1f79175ef3173eea859074c972101b83a944d4f8e382db78ca365eaa9"
+}
